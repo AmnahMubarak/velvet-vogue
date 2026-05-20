@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Checkout | Velvet Vogue</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">VELVET VOGUE</div>
+  <a href="cart.html">🛒 <span id="cartCount">0</span></a>
+</div>
+
+<div class="checkout-container">
+
+  <!-- LEFT: FORM -->
+  <div class="checkout-form">
+    <h2>Checkout</h2>
+
+    <form onsubmit="placeOrder(event)">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="text" id="address" placeholder="Address" required>
+      <input type="text" id="city" placeholder="City" required>
+
+      <button type="submit">Place Order</button>
+    </form>
+  </div>
+
+  <!-- RIGHT: ORDER SUMMARY -->
+  <div class="order-summary">
+    <h3>Your Order</h3>
+    <div id="orderItems"></div>
+    <h4 id="orderTotal"></h4>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+<script>
+  if (!localStorage.getItem("currentUser")) {
+    localStorage.setItem("redirectAfterLogin", "checkout.html");
+    window.location.href = "signin.html";
+  }
+</script>
+
+</body>
+</html>

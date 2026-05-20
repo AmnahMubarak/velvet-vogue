@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sign Up | Velvet Vogue</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">VELVET VOGUE</div>
+</div>
+
+<div class="auth-container">
+  <div class="auth-box">
+    <h2>Create Account</h2>
+
+    <form onsubmit="handleSignUp(event)">
+      <input type="text" id="signupName" placeholder="Full Name" required>
+      <input type="email" id="signupEmail" placeholder="Email address" required>
+      <input type="password" id="signupPassword" placeholder="Password" required>
+
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <p style="margin-top:20px; text-align:center; font-size:14px;">
+      Already have an account? <a href="signin.html">Sign In</a>
+    </p>
+  </div>
+</div>
+
+</body>
+</html>

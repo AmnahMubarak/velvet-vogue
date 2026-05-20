@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shop | Velvet Vogue</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo">VELVET VOGUE</div>
+  <a href="cart.html">🛒 <span id="cartCount">0</span></a>
+</div>
+
+<div class="shop">
+
+  <div class="filters">
+    <h3>CATEGORIES</h3>
+    <p onclick="displayProducts('all', this)" class="active">All</p>
+    <p onclick="displayProducts('women', this)">Women</p>
+    <p onclick="displayProducts('kids', this)">Kids & Baby</p>
+    <p onclick="displayProducts('beauty', this)">Health & Beauty</p>
+    <p onclick="displayProducts('toys', this)">Toys & Games</p>
+    <p onclick="displayProducts('home', this)">Home & Lifestyle</p>
+  </div>
+
+  <div class="products" id="productList"></div>
+
+</div>
+
+<!-- QUICK VIEW MODAL -->
+<div id="quickViewModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeQuickView()">✖</span>
+    <img id="qvImage">
+    <h3 id="qvName"></h3>
+    <p id="qvPrice"></p>
+    <p id="qvDesc"></p>
+    <button id="qvAddBtn">Add to Cart</button>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

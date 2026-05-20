@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order Confirmed | Velvet Vogue</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">VELVET VOGUE</div>
+</div>
+
+<div class="confirmation-container">
+
+  <div class="confirmation-box">
+    <h1>🎉 Order Confirmed!</h1>
+    <p>Thank you for shopping with Velvet Vogue.</p>
+
+    <p class="order-id">
+      Order ID: <strong id="orderId"></strong>
+    </p>
+
+    <p>
+      A confirmation email will be sent to you shortly.
+    </p>
+
+    <a href="index.html" class="btn">Continue Shopping</a>
+  </div>
+
+</div>
+
+<script>
+  const orderId = localStorage.getItem("lastOrderId") || "VV-000000";
+  document.getElementById("orderId").innerText = orderId;
+</script>
+</body>
+</html>

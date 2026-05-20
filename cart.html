@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cart | Velvet Vogue</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .cart-container {
+      width: 80%;
+      margin: 40px auto;
+    }
+
+    .cart-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 15px;
+    }
+
+    .cart-item img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      margin-right: 20px;
+    }
+
+    .cart-info {
+      flex: 1;
+    }
+
+    .cart-info h4 {
+      margin: 0 0 8px;
+    }
+
+    .remove-btn {
+      background: red;
+      color: white;
+      border: none;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+
+    .cart-total {
+      text-align: right;
+      font-size: 22px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<h2 style="text-align:center">Your Cart</h2>
+
+<div class="cart-container" id="cartItems"></div>
+
+<div class="cart-total" id="total"></div>
+
+<script src="js/script.js"></script>
+
+<button onclick="requireLoginForCheckout()">
+  Proceed to Checkout
+</button>
+
+</body>
+</html>
